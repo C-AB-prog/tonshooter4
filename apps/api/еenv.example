@@ -1,0 +1,36 @@
+# Database
+DATABASE_URL="postgresql://tonshooter:tonshooter_dev_pass@localhost:5432/tonshooter"
+
+# Server
+PORT=3001
+NODE_ENV=development
+CORS_ORIGIN=http://localhost:5173
+
+# Telegram Bot
+# ОБЯЗАТЕЛЬНО: Получите токен от @BotFather
+TELEGRAM_BOT_TOKEN=your_bot_token_here
+TELEGRAM_BOT_USERNAME=your_bot_username
+
+# JWT Secret
+# ВАЖНО: Смените на случайную строку в продакшне
+JWT_SECRET=your_jwt_secret_here_change_in_production
+
+# Game Settings
+MIN_ACTION_INTERVAL_MS=100
+MAX_REFERRAL_REWARDS_PER_DAY=10
+ENERGY_REGEN_MINUTES=5
+MAX_ENERGY=100
+
+# Withdrawal Settings
+DEVELOPER_FEE_PERCENT=5
+MIN_WITHDRAWAL_TON=1
+MAX_WITHDRAWAL_TON=25
+WITHDRAWAL_COOLDOWN_HOURS=24
+
+# TON Blockchain
+TON_NETWORK=testnet
+TON_API_KEY=your_ton_api_key
+
+# Admin Telegram IDs (comma-separated)
+# Пример: 123456789,987654321
+ADMIN_TG_IDS=

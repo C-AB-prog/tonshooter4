@@ -1,0 +1,9 @@
+# API URL
+# Для локальной разработки
+VITE_API_URL=http://localhost:3001
+
+# Для продакшна замените на ваш домен:
+# VITE_API_URL=https://api.yourdomain.com
+
+# App Name
+VITE_APP_NAME=TON SHOOTER
